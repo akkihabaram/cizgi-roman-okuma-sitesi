@@ -429,136 +429,279 @@ footer{
     z-index: 100;
 }
 /*----------------------------------------*/
-@media (max-width: 1000px) {
-    .containermangaadkonu{
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 1200px) {
+    .containermanga {
+        flex-direction: column;
+        align-items: center;
+    }
+    .containermangaadkonu {
+        margin-top: 2rem;
+        padding: 0 2rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .containerheader {
+        margin-top: 1rem;
+        flex-wrap: wrap;
+    }
+    nav {
+        margin: 1rem 7% 0;
+        width: auto;
+    }
+    .nav1 {
+        margin: 0;
+    }
+    .containermangaadkonu {
         padding: 0;
     }
-    .containermangaadkonu .mangakonu{
+    .containermangaadkonu .mangakonu {
         margin-top: 0.4rem;
     }
-    .mangakonu p{
-        scale: 0.8;
+    .mangakonu p {
+        font-size: 0.9rem;
     }
 }
-@media (max-width: 880px) {
-    .navtext{
-        scale: 0.7;
-        padding: 0 0.2rem;
+
+@media (max-width: 900px) {
+    .nav1 img {
+        width: 5rem;
     }
-    .navtext:hover{
-        scale: 0.9;
+    .navtext {
+        font-size: 0.9rem;
+        padding: 0 0.5rem;
     }
-    .bolumler .btn{
-        font-size: 0.7rem;
+    .navtext:hover {
+        scale: 1.05;
+    }
+    .containerheader {
+        margin-top: 1rem;
+    }
+    nav {
+        margin: 1rem auto;
+        width: 90%;
+    }
+    .bolumler .btn {
+        font-size: 0.85rem;
+        padding: 0.7rem;
     }
 }
-@media (max-width: 700px) {
-    .navtext{
-        scale: 0.7;
-        padding: 0 0;
+
+@media (max-width: 768px) {
+    .containerheader {
+        flex-direction: column;
+        gap: 1rem;
     }
-    .containermanga{
+    nav {
+        width: 100%;
+        flex-direction: column;
+        gap: 1rem;
+        margin: 1rem 0;
+    }
+    .nav1 {
         display: flex;
+        justify-content: center;
+    }
+    .nav1 img {
+        width: 5rem;
+    }
+    .nav2 {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .navtext {
+        scale: 1;
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+    .navtext:hover {
+        scale: 1.05;
+    }
+    .containermangalar {
         flex-wrap: wrap;
         justify-content: center;
-        padding-top: 2rem;
     }
-    .containermangaadkonu{
-        margin-top: 2rem;
+    .manga {
+        width: 8rem;
+        height: 15rem;
+        margin: 0.5rem;
     }
-    .containermangaadkonu .mangakonu{
-        margin-top: 0;
+    .mangaresim img {
+        width: 8rem;
+        height: 12rem;
     }
-    .buttons{
-        margin: auto;
-        margin-top: 1.8rem;
+    .mangatext h3 {
+        font-size: 0.85rem;
     }
-    .cevirmen{
-        width: 100vw;
-        padding-left: 1rem;
-    }
-}
-@media (max-width: 650px) {
-    .nav2 .navtext{
-        display: none;
-    }
-    .navtext{
-        scale: 0.8;
-        padding: 0 0.4rem;
-    }
-    .navtext:hover{
-        scale: 0.92;
-    }
-    .navanasayfaanasayfa{
-        display: flex;
-    }
-    .manga{
-        width: 7rem;
-        height: 13.72rem;
+    .containermanga {
+        flex-direction: column;
+        align-items: center;
         margin: 0 1rem;
     }
-    .mangaresim img{
+    .containermangaadkonu .mangaadi h1 {
+        font-size: 1.5rem;
+    }
+    .cevirmen {
+        width: 100%;
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 680px) {
+    .nav2 .navtext {
+        display: none;
+    }
+    .navanasayfaanasayfa {
+        display: flex;
+    }
+    .manga {
+        width: 7rem;
+        height: 13.72rem;
+        margin: 0 0.5rem;
+    }
+    .mangaresim img {
         width: 7rem;
         height: 10.5rem;
     }
-    .mangatext h3{
-        font-size: 0.9rem;
+    .mangatext h3 {
+        font-size: 0.8rem;
     }
-    .containermangalar{
-        padding: 1;
+    .containermangalar {
+        padding: 1rem 0;
     }
-    .yenibolum{
+    .yenibolum {
         margin-top: 0.5rem;
     }
-    #kategorilersection{
-        margin-top: 0.5rem
+    #kategorilersection {
+        margin: 0 1rem;
     }
-    .baslik h2{
-        font-size: 1.3rem;
+    .baslik {
+        margin: 0 1rem;
     }
-    .kategoriler a{
-        scale: 0.8;
-        margin: 0;
+    .baslik h2 {
+        font-size: 1.2rem;
     }
-    .kategoriler a:hover{
-        scale: 0.92;
+    .kategoriler {
+        margin: 0 1rem;
     }
-    footer{
-        font-size: 0.8rem;
-        color: var(--second-color);
+    .kategoriler a {
+        font-size: 0.85rem;
+        padding: 0.7rem;
+        margin: 0.5rem;
     }
-    .cookies{
-        scale: 0.8;
+    .kategoriler a:hover {
+        scale: 1.05;
+    }
+    .containersearch {
+        margin: 1rem 1rem;
+        width: calc(100% - 2rem);
+    }
+    .containersearch input {
+        width: 80%;
+    }
+    footer {
+        font-size: 0.9rem;
+        padding: 1rem;
+    }
+    footer div {
+        padding: 0.5rem 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .okuma img {
+        width: 100%;
+        max-width: 100vw;
+    }
+    .nav1 img {
+        width: 4rem;
+    }
+    .populer {
+        margin: 0 1rem;
+    }
+    .containermanga {
+        padding: 1rem;
+    }
+    .containermangaresimbilgi {
+        width: 100%;
+    }
+    .containermangaresimbilgi .resim img {
+        width: 100%;
+        height: auto;
+        max-width: 12rem;
+        margin: 0 auto;
+    }
+    .buttons {
+        width: 100%;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .buttons .btn {
         width: 100%;
     }
 }
-@media (max-width: 640px) {
-    .okuma img{
-        width: 100vw;
-    }
-}
+
 @media (max-width: 570px) {
-    .bolumler j1{
+    .bolumler j1 {
         display: none;
     }
-    .bolumadi{
-        scale: 0.85;
+    .bolumadi {
+        font-size: 0.9rem;
     }
-    .cevirmen p{
+    .cevirmen p {
         font-size: 1rem;
     }
+    .containermangalar {
+        overflow-x: auto;
+    }
+    .manga {
+        flex-shrink: 0;
+    }
 }
+
 @media (max-width: 480px) {
-    .containerheader k{
+    .containerheader k {
         display: none;
     }
-    .bolumler j2{
+    .bolumler j2 {
         display: none;
     }
-    .bolumadi{
-        scale: 0.7;
+    .bolumadi {
+        font-size: 0.8rem;
     }
-    .cookies .btn{
-        scale: 0.9;
+    .nav1 img {
+        width: 3.5rem;
+    }
+    .navtext {
+        font-size: 0.75rem;
+        padding: 0.3rem;
+    }
+    .manga {
+        width: 6rem;
+        height: 11.8rem;
+    }
+    .mangaresim img {
+        width: 6rem;
+        height: 9rem;
+    }
+    .mangatext h3 {
+        font-size: 0.7rem;
+    }
+    .baslik h2 {
+        font-size: 1rem;
+    }
+    .kategoriler a {
+        font-size: 0.75rem;
+        padding: 0.5rem;
+        margin: 0.3rem;
+    }
+    .cookies {
+        width: calc(100% - 2rem);
+        padding: 1rem;
+        font-size: 0.85rem;
+    }
+    footer {
+        font-size: 0.8rem;
     }
 }
